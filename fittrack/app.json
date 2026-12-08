@@ -6,6 +6,9 @@
     "scheme": "fittrack",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
+    "experiments": {
+      "baseUrl": "/Mobil-Programlama/fittrack/dist"
+    },
     "plugins": [
       "expo-router",
       [
@@ -24,9 +27,7 @@
     ],
     "android": {
       "package": "com.student.fittrack",
-      "permissions": [
-        "android.permission.ACTIVITY_RECOGNITION"
-      ]
+      "permissions": ["android.permission.ACTIVITY_RECOGNITION"]
     },
     "ios": {
       "bundleIdentifier": "com.student.fittrack"
